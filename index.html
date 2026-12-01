@@ -4,10 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Transpilador JavaScript → Python</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="css/main.css">
 </head>
+
 <body>
   <main class="contenedor">
     <header class="cabecera">
@@ -16,11 +22,14 @@
         <span class="flecha">→</span>
         <span class="tile tile-codigo">PY</span>
       </div>
+
       <h1>Transpilador de Código</h1>
+
       <p>Escribe tu código JavaScript, presiona "Transpilar" y obtén su equivalente en Python.</p>
     </header>
 
     <section class="paneles">
+
       <div class="panel panel-texto">
         <div class="panel-cabecera">
           <label for="entrada">JavaScript</label>
@@ -28,7 +37,9 @@
             <button type="button" id="btnLimpiar">Limpiar</button>
           </div>
         </div>
+
         <textarea id="entrada" placeholder="console.log('Hola mundo');" spellcheck="false"></textarea>
+
         <span id="contEntrada" class="contador">0 líneas</span>
       </div>
 
@@ -41,9 +52,12 @@
             <button type="button" id="btnCopiar">Copiar código resultante</button>
           </div>
         </div>
+
         <textarea id="salida" placeholder="Aquí aparecerá el código Python" spellcheck="false" readonly></textarea>
+
         <span id="contSalida" class="contador">0 líneas</span>
       </div>
+
     </section>
 
     <div class="fila-boton">
@@ -51,6 +65,7 @@
     </div>
 
     <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+
   </main>
 </body>
 </html>
